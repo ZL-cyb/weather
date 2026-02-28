@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Monitoring Cuaca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌤️ Sistem Monitoring Cuaca</h1>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Masukkan nama kota...">
+            <button onclick="getWeather()">Cari</button>
+        </div>
+
+        <div class="weather-card" id="weatherCard">
+            <h2 id="cityName">-</h2>
+            <img id="weatherIcon" src="" alt="">
+            <p id="temperature">- °C</p>
+            <p id="description">-</p>
+            <div class="details">
+                <p>💧 Kelembapan: <span id="humidity">-</span>%</p>
+                <p>🌬️ Angin: <span id="wind">-</span> m/s</p>
+            </div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
